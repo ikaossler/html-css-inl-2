@@ -8,7 +8,24 @@
     </head>
 
     <body>
-        <header>Header</header>
+        <header class="side-header">
+            <h1 class="logo">Good Morning Club</h1>
+
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+            <label for="nav-toggle" class="hamburger" aria-label="open menu">
+                <img src="menu_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.svg" alt="ikon">
+            </label>
+
+            <nav class="overlay">
+                <label for="nav-toggle" class="close" aria-label="Close menu">X</label>
+                <ul class="overlay-menu">
+                    <li>Home</li>
+                    <li>Menu</li>
+                    <li>Contact</li>
+                </ul>
+            </nav>
+        </header>
 
 
         <main>
@@ -326,6 +343,66 @@
                         </div>
                         </section>
             
+ <!------------------- NEWS -----------------
+-------------------------------------------------------
+------------------------------------------------------->
+
+<section class="menu-section news">
+                <h2>News</h2>
+
+                <div class="news">
+                    <h3>2025-Dec-24 Xmas Deals</h3>
+                    <p>We´re open on Christmas Eve! Pop in for a fresh breakfast to get you all calm and 
+                        demure for the in-laws lunch :)</p>
+
+                             <h3>202-Nov-20 Sunshine on the menu</h3>
+                    <p>We've added an Acai bowl to the breakfast menu to keep your energy levels up throughout 
+                        the gloomy darkness. 
+                    </p>
+
+                         <h3>2025-Oct-30 Pumkin Spice Latte Weekend</h3>
+                    <p>Only this weekens on the menu - out very own pumpkin spice blend!
+                        Avalable with oat, almond and cow's milk!
+                    </p>
+
+                         <h3>2025-Sep-01 Carrot Cake Bonanza</h3>
+                    <p>Our carrot cake recipe is now renewed and better than ever.
+                        Pop in for a slide. All organic, of course!
+                    </p>
+                    </div>
+                    </section>
+
+<!------------------- CONTACT -----------------
+-------------------------------------------------------
+------------------------------------------------------->
+
+ <section class="menu-section contact">
+     <h2>Contact</h2>
+       
+        <form action="/action_page.php">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="firstname" placeholder="First name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Email">
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Message"></textarea>
+
+        <button type="submit">Send</button>
+
+        <fieldset>
+                <input type="checkbox" name="Category" value="Sips">
+                <label for="Sips">Sips</label>
+                 <input type="checkbox" name="Category" value="Crub">
+                <label for="Crub">Crub</label>
+                 <input type="checkbox" name="Category" value="Other">
+                <label for="Other">Other</label>
+        </fieldset>
+
+    </form>
+     </section>
+
 
         </main>
 

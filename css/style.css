@@ -1,3 +1,8 @@
-body {
-  background-color: pink;
+/* SCSS Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }/*# sourceMappingURL=style.css.map */
