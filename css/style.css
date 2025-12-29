@@ -1,3 +1,44 @@
+.menu-category ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-category li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.overlay, .nav-toggle {
+  display: none;
+}
+
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+address {
+  display: flex;
+  flex-direction: column;
+}
+
+.open-hours, .contact-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.open-hours {
+  gap: 0.5rem;
+}
+
 /* SCSS Reset */
 *,
 *::before,
@@ -5,4 +46,14 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+}
+
+body {
+  background-color: pink;
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
 }/*# sourceMappingURL=style.css.map */
