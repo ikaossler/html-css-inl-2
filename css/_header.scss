@@ -1,11 +1,12 @@
 .site-header {
-    display: flex;
-    justify-content: space-between;
+  display: flex;
+  justify-content: space-between;
+  background-color: #2b6eda;
+  color: white;
+  padding: 4px;
 }
 
-.overlay, .nav-toggle {
-display: none;
+.overlay,
+.nav-toggle {
+  display: none;
 }
-
-
-
