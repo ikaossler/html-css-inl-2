@@ -13,11 +13,16 @@
 }
 
 body {
-    background-color: pink;
+    background-color: turquoise;
   margin: 0;
+  padding: 15px;
 }
 
 img {
   max-width: 100%;
   display: block;
+}
+
+ul {
+  list-style: none;
 }
