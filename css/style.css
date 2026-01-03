@@ -3,6 +3,17 @@ main {
   grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
   padding: 1rem;
+  min-height: 100vh;
+  background-image: url(https://postmodernistx.github.io/fed25d-supreme-fiesta/assets/fed-inl2/background.jpg);
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.h2 {
+  font-family: "Oi", serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .item-name {
@@ -205,4 +216,26 @@ img {
 
 ul {
   list-style: none;
+}
+
+h1 {
+  font-family: "Bagel Fat One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2,
+h3 {
+  font-family: "Oi", serif;
+}
+
+ul,
+h4 {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p {
+  font-family: "Fira Code", monospace;
 }/*# sourceMappingURL=style.css.map */
