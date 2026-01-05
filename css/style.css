@@ -597,7 +597,6 @@ address {
 @media (max-width: 768px) {
   .site-footer {
     flex-direction: column;
-    align-items: center;
     gap: 1rem;
     font-size: 0.8em;
   }
