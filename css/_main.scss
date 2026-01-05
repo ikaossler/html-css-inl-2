@@ -1,5 +1,6 @@
 main {
   display: grid;
+  position: relative;
   grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
   padding: 1rem;
@@ -10,7 +11,7 @@ main {
   min-height: 100vh;
 }
 
-.h2 {
+h2 {
   font-family: "Oi", serif;
   font-weight: 400;
   font-style: normal;
@@ -31,6 +32,11 @@ main {
   margin-bottom: 0;
   border-bottom: 2px solid #2b6eda;
   color: #2b6eda;
+  font-size: 2.8rem;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.2rem;
+  letter-spacing: 0.03rem;
 }
 
 .menu-section-sips li:nth-child(3n + 1) {
@@ -100,6 +106,11 @@ main {
   color: #422b2b;
   padding-left: 0.5rem;
   padding-right: 0.5rem;
+  font-size: 2.8rem;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.2rem;
+  letter-spacing: 0.03rem;
 }
 
 .grub-right h3,
@@ -159,9 +170,15 @@ main {
   grid-auto-rows: min-content;
   gap: 5rem;
 }
+
 .news-title {
   border-bottom: 2px solid #f79eb0;
   color: #f79eb0;
+  font-size: 2.8rem;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.2rem;
+  letter-spacing: 0.03rem;
 }
 
 .news-title,
@@ -177,6 +194,7 @@ main {
 /*------------------------------------------------------
 -------------------CONTACT------------------------------
 -------------------------------------------------------*/
+
 .contact-form {
   grid-column: 1 / -1;
   display: grid;
@@ -197,6 +215,11 @@ main {
   color: #ffb205;
   border-bottom: 2px solid #ffb205;
   position: relative;
+  font-size: 2.8rem;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.2rem;
+  letter-spacing: 0.03rem;
 }
 
 .menu-section-contact .heart-icon {
@@ -229,6 +252,11 @@ main {
   padding: 0.3rem;
   height: 100px;
   font-family: "Fira Code", monospace;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: black;
 }
 
 .contact-form button {
@@ -274,14 +302,27 @@ input[type="checkbox"] {
 .checkmark-icon {
   display: none;
   top: 2px;
-  width: 45px;
-  height: 45px;
+  width: 40px;
+  height: 40px;
   pointer-events: none;
   position: absolute;
   left: 6px;
-  transform: translate(-35%, -50%);
+  transform: translate(-30%, -45%);
 }
 
 input[type="checkbox"]:checked + .checkmark-icon {
   display: block;
+}
+
+/*------------------------------------------------------
+-------------------SVG-LINJE----------------------------
+-------------------------------------------------------*/
+
+.random-line {
+  position: absolute;
+  bottom: 5px;
+  left: 53%;
+  height: 70px;
+  width: auto;
+  transform: translateX(-50%);
 }
