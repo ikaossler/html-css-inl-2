@@ -60,6 +60,7 @@ h2 {
 
 .sips-left {
   border-right: 2px solid #2b6eda;
+  position: relative;
 }
 
 .sips-right ul,
@@ -97,6 +98,11 @@ h2 {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
+}
+
+.menu-section-grub p {
+  font-size: 0.7em;
+  padding-top: 0.3rem;
 }
 
 .menu-section-grub h2 {
@@ -188,7 +194,8 @@ h2 {
 
 .news p {
   margin-bottom: 2rem;
-  margin-top: 0.2rem;
+  margin-top: 0.5rem;
+  font-size: 0.7em;
 }
 
 /*------------------------------------------------------
@@ -315,7 +322,7 @@ input[type="checkbox"]:checked + .checkmark-icon {
 }
 
 /*------------------------------------------------------
--------------------SVG-LINJE----------------------------
+-------------------SVG----------------------------------
 -------------------------------------------------------*/
 
 .random-line {
@@ -325,4 +332,13 @@ input[type="checkbox"]:checked + .checkmark-icon {
   height: 70px;
   width: auto;
   transform: translateX(-50%);
+}
+
+.coffee-cup {
+  position: absolute;
+  bottom: 5px;
+  left: 53%;
+  height: 70px;
+  width: auto;
+  transform: translate(-50%, -400%);
 }
