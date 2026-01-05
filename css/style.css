@@ -377,6 +377,15 @@ input[type=checkbox]:checked + .checkmark-icon {
     border-right: none;
     padding-left: 0;
   }
+  .grub-right ul {
+    display: flex;
+    flex-direction: column;
+  }
+  .grub-right ul li {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+  }
 }
 @media (max-width: 768px) {
   main {
@@ -412,59 +421,10 @@ input[type=checkbox]:checked + .checkmark-icon {
   }
   .random-line {
     position: static;
-    width: 150px;
-    height: auto;
-    margin: 1rem auto;
-    transform: none;
-  }
-}
-@media (max-width: 768px) and (min-width: 601px) {
-  main {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1rem;
-  }
-}
-@media (max-width: 768px) and (min-width: 601px) and (max-width: 768px) and (min-width: 601px) {
-  .menu-section-contact,
-  .column-news {
-    grid-column: 1/-1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    margin: 0 auto;
-  }
-}
-@media (max-width: 768px) and (min-width: 601px) {
-  .sips-right {
-    border-right: 2px solid #2b6eda;
-  }
-  .heart-icon {
-    position: static;
-    width: 40px;
-    height: auto;
-    margin: 1rem auto;
-    transform: none;
-  }
-  .coffee-cup {
-    position: static;
-    width: 80px;
-    height: auto;
-    margin: 2rem auto;
-    transform: none;
-  }
-  .random-line {
-    position: static;
     margin: 2rem auto 0 auto;
     width: 150px;
     height: auto;
     transform: none;
-  }
-  .menu-section-sips,
-  .menu-section-grub {
-    display: block;
   }
 }
 .site-header {
