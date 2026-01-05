@@ -331,6 +331,47 @@ input[type="checkbox"]:checked + .checkmark-icon {
   display: block;
 }
 
+.input-group {
+  position: relative;
+  font-family: "Fira Code", monospace;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 1.4rem 0.3rem 0.3rem 0.3rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #8fa8db;
+  font-family: "Fira Code", monospace;
+  font-size: 1rem;
+  color: black;
+  outline: none;
+}
+
+.input-group label {
+  position: absolute;
+  top: 1.4rem;
+  left: 0.3rem;
+  color: #666;
+  font-size: 1rem;
+  font-family: "Fira Code", monospace;
+  pointer-events: none;
+  transition: 0.3s ease all;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label,
+.input-group textarea:focus + label,
+.input-group textarea:not(:placeholder-shown) + label {
+  top: -0.6rem;
+  font-size: 0.7rem;
+  color: #ffb205;
+  background-color: white;
+  padding: 0 0.3rem;
+  border-radius: 4px;
+}
+
 /*------------------------------------------------------
 -------------------SVG----------------------------------
 -------------------------------------------------------*/
