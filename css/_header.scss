@@ -3,10 +3,66 @@
   justify-content: space-between;
   background-color: #2b6eda;
   color: white;
-  padding: 4px;
+  padding: 10px;
+  position: relative;
+  z-index: 1;
 }
 
-.overlay,
-.nav-toggle {
+.overlay {
   display: none;
+  position: fixed;
+  top: 60px; /* under headern, justera efter din headerhöjd */
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #ffb205;
+  z-index: 10000;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.overlay-menu {
+  font-family: "Bagel Fat One", system-ui;
+  font-size: 2em;
+  color: #422b2b;
+}
+
+.nav-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.icon-menu {
+  filter: invert(1);
+  width: 80px;
+  height: 70px;
+}
+
+.icon-close {
+  display: none;
+  position: relative; /* för att kunna z-index */
+  z-index: 10002;
+}
+
+.hamburger {
+  position: relative;
+  width: 50px; /* lagom storlek för ikonerna */
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.nav-toggle:checked + .hamburger .icon-menu {
+  display: none;
+}
+
+.nav-toggle:checked + .hamburger .icon-close {
+  display: block;
+}
+.nav-toggle:checked ~ .overlay {
+  display: flex;
 }

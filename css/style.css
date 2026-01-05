@@ -1,3 +1,4 @@
+@charset "UTF-8";
 main {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -175,11 +176,6 @@ main {
 /*------------------------------------------------------
 -------------------CONTACT------------------------------
 -------------------------------------------------------*/
-.menu-section-contact h2 {
-  color: #ffb205;
-  border-bottom: 2px solid #ffb205;
-}
-
 .contact-form {
   grid-column: 1/-1;
   display: grid;
@@ -188,18 +184,33 @@ main {
   margin: 1rem;
 }
 
+.menu-section-contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  position: relative;
+  gap: 1rem;
+}
+
+.menu-section-contact h2 {
+  grid-column: 1/-1;
+  color: #ffb205;
+  border-bottom: 2px solid #ffb205;
+  position: relative;
+}
+
+.menu-section-contact .heart-icon {
+  position: absolute;
+  top: 40px;
+  left: calc(100% - 40px);
+  width: 70px;
+  height: 70px;
+  transform: translate(-80%, -65%);
+}
+
 .form-left {
   display: flex;
   flex-direction: column;
   gap: 1rem;
-}
-
-.form-right {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  border: none;
-  padding: 0;
 }
 
 .contact-form input {
@@ -233,17 +244,117 @@ main {
   font-size: 0.8em;
 }
 
+.form-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  border: none;
+  padding: 0;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  font-family: "Fira Code", monospace;
+  gap: 8px;
+  position: relative;
+}
+
+input[type=checkbox] {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  cursor: pointer;
+  position: relative;
+  appearance: none;
+}
+
+.checkmark-icon {
+  display: none;
+  top: 2px;
+  width: 45px;
+  height: 45px;
+  pointer-events: none;
+  position: absolute;
+  left: 6px;
+  transform: translate(-35%, -50%);
+}
+
+input[type=checkbox]:checked + .checkmark-icon {
+  display: block;
+}
+
 .site-header {
   display: flex;
   justify-content: space-between;
   background-color: #2b6eda;
   color: white;
-  padding: 4px;
+  padding: 10px;
+  position: relative;
+  z-index: 1;
 }
 
-.overlay,
-.nav-toggle {
+.overlay {
   display: none;
+  position: fixed;
+  top: 60px; /* under headern, justera efter din headerhöjd */
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #ffb205;
+  z-index: 10000;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.overlay-menu {
+  font-family: "Bagel Fat One", system-ui;
+  font-size: 2em;
+  color: #422b2b;
+}
+
+.nav-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.icon-menu {
+  filter: invert(1);
+  width: 80px;
+  height: 70px;
+}
+
+.icon-close {
+  display: none;
+  position: relative; /* för att kunna z-index */
+  z-index: 10002;
+}
+
+.hamburger {
+  position: relative;
+  width: 50px; /* lagom storlek för ikonerna */
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.nav-toggle:checked + .hamburger .icon-menu {
+  display: none;
+}
+
+.nav-toggle:checked + .hamburger .icon-close {
+  display: block;
+}
+
+.nav-toggle:checked ~ .overlay {
+  display: flex;
 }
 
 .site-footer {
