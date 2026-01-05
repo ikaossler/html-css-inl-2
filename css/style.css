@@ -347,11 +347,11 @@ input[type=checkbox]:checked + .checkmark-icon {
 
 .coffee-cup {
   position: absolute;
-  bottom: 5px;
+  bottom: 1px;
   left: 53%;
   height: 80px;
   width: 60px;
-  transform: translate(-50%, -510%);
+  transform: translate(-50%, -520%);
 }
 
 /*------------------------------------------------------
@@ -407,7 +407,7 @@ input[type=checkbox]:checked + .checkmark-icon {
     position: static;
     width: 80px;
     height: auto;
-    margin: 1rem auto;
+    margin: 2rem auto;
     transform: none;
   }
   .random-line {
@@ -424,6 +424,20 @@ input[type=checkbox]:checked + .checkmark-icon {
     grid-template-columns: 1fr 1fr;
     gap: 1rem;
   }
+}
+@media (max-width: 768px) and (min-width: 601px) and (max-width: 768px) and (min-width: 601px) {
+  .menu-section-contact,
+  .column-news {
+    grid-column: 1/-1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 0 auto;
+  }
+}
+@media (max-width: 768px) and (min-width: 601px) {
   .sips-right {
     border-right: 2px solid #2b6eda;
   }
@@ -438,22 +452,19 @@ input[type=checkbox]:checked + .checkmark-icon {
     position: static;
     width: 80px;
     height: auto;
-    margin: 1rem auto;
+    margin: 2rem auto;
     transform: none;
   }
   .random-line {
-    position: absolute;
-    bottom: 10px;
-    left: 50%;
-    width: 150x;
-    transform: translateX(-50%);
+    position: static;
+    margin: 2rem auto 0 auto;
+    width: 150px;
+    height: auto;
+    transform: none;
   }
   .menu-section-sips,
   .menu-section-grub {
     display: block;
-  }
-  .menu-section-contact {
-    grid-column: 1/-1;
   }
 }
 .site-header {
@@ -583,6 +594,34 @@ address {
   gap: 0.5rem;
 }
 
+@media (max-width: 768px) {
+  .site-footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.8em;
+  }
+  address,
+  .open-hours,
+  .contact-info {
+    align-items: center;
+    text-align: center;
+  }
+}
+@media (max-width: 600px) {
+  .site-footer {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.8em;
+  }
+  address,
+  .open-hours,
+  .contact-info {
+    align-items: center;
+    text-align: center;
+  }
+}
 /* SCSS Reset */
 *,
 *::before,

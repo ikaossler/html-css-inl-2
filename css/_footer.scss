@@ -21,3 +21,35 @@ address {
 .open-hours {
   gap: 0.5rem;
 }
+
+@media (max-width: 768px) {
+  .site-footer {
+    flex-direction: column; // staplar innehållet vertikalt på mobilen
+    align-items: center; // centrerar allt horisontellt
+    gap: 1rem; // ger lite luft mellan sektionerna
+    font-size: 0.8em; // lite större text än desktop, men fortfarande lagom
+  }
+
+  address,
+  .open-hours,
+  .contact-info {
+    align-items: center; // centrerar innehållet i varje block
+    text-align: center; // centrerar texten i varje block
+  }
+}
+
+@media (max-width: 600px) {
+  .site-footer {
+    flex-direction: column; // staplar innehållet vertikalt på mobilen
+    align-items: center; // centrerar allt horisontellt
+    gap: 1rem; // ger lite luft mellan sektionerna
+    font-size: 0.8em; // lite större text än desktop, men fortfarande lagom
+  }
+
+  address,
+  .open-hours,
+  .contact-info {
+    align-items: center; // centrerar innehållet i varje block
+    text-align: center; // centrerar texten i varje block
+  }
+}
