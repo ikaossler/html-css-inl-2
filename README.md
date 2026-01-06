@@ -19,3 +19,5 @@ Jag är medveten om att det finns mycket kvar att lära, särskilt kring respons
 ![Mobile nedtill](Screeshots/Mobile2.png)
 ![Mobile contact](Screeshots/Mobile.png)
 ![Mobile footer](<Screeshots/footer mobile.png>)
+![Lighthouse mobile](<Light house mobile.png>)
+![Lighthouse desktop](<Lighthouse desktop.png>)
